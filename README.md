@@ -8,6 +8,7 @@ forest classifier**.
 
 ```r
 # from GitHub (no download needed)
+install.packages(c("shiny", "bslib", "plotly", "DT", "ranger", "rpart", "nnet", "class"))
 shiny::runGitHub("animal-risk-shiny", "amgiovenco")
 
 # or locally, from the repo folder
