@@ -1,0 +1,6 @@
+data-raw/animals_info.csv
+.Rproj.user/
+.Rhistory
+.RData
+rsconnect/
+.DS_Store
